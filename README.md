@@ -2,20 +2,44 @@
 
 <img align="right" src="beta-qr.png" width="168" alt="QR code that installs the Pokemon Randomizer beta through FBI">
 
-**2.5.0 beta 3** is a test build of the next version. The stable version,
+**2.5.0 beta 4** is a test build of the next version. The stable version,
 2.4.4, is on the [main page](https://github.com/ZIPender/pkmn-randomizer-3ds).
 
 1. On your 3DS, open **FBI** › **Remote Install** › **Scan QR Code**.
 2. Point the camera at this code. It always installs the newest beta, over
    the version you have: your settings and randomized games stay.
 3. Start **Pokemon Randomizer** from the HOME Menu. The first screen says
-   **Version 2.5.0 beta 3**.
+   **Version 2.5.0 beta 4**.
 
 No camera handy? Copy `pokemon-randomizer.cia` from the
 [beta release](https://github.com/ZIPender/pkmn-randomizer-3ds/releases/tag/beta-latest)
 to the SD card and install it with FBI. Use the CIA rather than the `.3dsx`:
 the installed app gets more memory than the Homebrew Launcher one, and only
 the installed app can put games on the HOME Menu.
+
+## New in beta 4
+
+- **Fix: Black 2 and White 2 showed "An error has occurred. Please turn off
+  the power." as Colress's battle started in the Pokémon World Tournament**
+  (Driftveil Tournament, a player's report). *Trainer held items* gave two of
+  his Pokémon the same berry, and the tournament, like a battle facility,
+  can't build a team that holds an item twice. Tournament teams now never
+  hold the same item or the same Pokémon twice. Seen in an emulator with the
+  player's own seed and settings code: the error screen with 2.4.4, the
+  whole tournament played through with this beta. If your game has
+  *Trainer held items* on, make it again with the same seed and settings
+  code and keep playing your save: only the tournament teams' items change
+  (and some trainers' Pokémon use another of their own abilities).
+- **Totem Pokémon follow the level options**
+  ([issue #8](https://github.com/ZIPender/pkmn-randomizer-3ds/issues/8)):
+  totems and the allies they call take the higher of *Wild Pokémon levels*
+  and *Trainer levels*, whether they are randomized or not.
+- **A last check before every game is written.** Every Pokémon a battle can
+  put in front of you (trainers, totems, legendaries, wild Pokémon, gifts,
+  trades) is checked against what the game's battle code accepts: a real
+  Pokémon and form, a level from 1 to 100, real moves with none twice, an
+  item it can hold, an ability it has, a team of 1 to 6. Anything wrong is
+  put back the way the game had it and noted in the log.
 
 ## New in beta 3
 
@@ -40,7 +64,7 @@ the installed app can put games on the HOME Menu.
   double speaks its single battle lines. Beta 1 left these games with single
   battles: make yours again with this beta to get double battles.
 
-## New in 2.5.0 (betas 1 to 3)
+## New in 2.5.0 (betas 1 to 4)
 
 - **Alternate forms** (General tab, on in every style). A Pokémon the
   randomizer places can come in any of its real forms: Alolan Vulpix,
@@ -71,9 +95,9 @@ the installed app can put games on the HOME Menu.
 - **Totem Pokémon** (Sun, Moon, Ultra Sun, Ultra Moon; *Similar strength* in
   Casual and Standard, *Random* in Chaos;
   [issue #8](https://github.com/ZIPender/pkmn-randomizer-3ds/issues/8)).
-  Each trial's Totem and the allies it calls become other Pokémon of the same
-  level, with the moves those learn by then. They keep their aura and held
-  item.
+  Each trial's Totem and the allies it calls become other Pokémon at their
+  level (raised by the level options), with the moves those learn by then.
+  They keep their aura and held item.
 - **Fix: eShop Sun, Moon, Ultra Sun and Ultra Moon without their update.**
   The app read their game code wrongly: no TM, shiny or cheat changes, and
   their HOME Menu copy crashed at start (a black screen and an error on the
@@ -88,27 +112,38 @@ the installed app can put games on the HOME Menu.
 Tested before this beta, in emulators and on real dumps:
 
 - Every game opens, randomizes and saves with each new option, in every
-  style (about 395,000 automated checks on 35 game dumps, plus fault and
-  memory tests).
+  style (about 408,000 automated checks on 35 game dumps, plus fault and
+  memory tests). The last check above finds nothing to fix on any of the 35
+  games, with every style and with every option at its strongest.
+- **Trainer battles, for real:** a test bench loads a save in front of a
+  trainer, swaps in any trainer of the randomized game as the battle starts,
+  and fights it with a strong team, while watching for error screens,
+  crashes and freezes. With the Standard style and with every option at its
+  strongest (Double battles on):
+  - **Game Boy, Game Boy Color, Game Boy Advance:** about 9,000 battles in
+    Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald,
+    FireRed and LeafGreen, including double battles, double battles with one
+    Pokémon able to fight, and Emerald's battle beside Steven. No crash.
+  - **DS:** about 2,600 battles in White 2, Black 2, White and Platinum,
+    including battles beside a partner and against two trainers. No crash.
+  - **World Tournament:** the Driftveil Tournament played through in White 2.
+  - **3DS:** under way (Ultra Sun so far without a crash); results will be
+    added here.
+- **Double battles on 3DS:** Ultra Sun and X, one Pokémon against two (a
+  loss sends you home as usual).
 - **Totems:** in Ultra Sun a randomized Totem showed its aura, used its
   ability and called a randomized ally.
 - **Special shops:** Red, Emerald, Platinum and Sun showed the shop lists of
   the spoiler log, and an item could be bought; the Poké Ball and Potion
   clerk stayed the same.
-- **Double battles:** Emerald and FireRed (single battle with one Pokémon,
-  real double battle with two, rival kept single); Diamond, Platinum,
-  HeartGold, White and Black 2 (beta 2: a single battle with one Pokémon, a
-  real double battle with two, each played to the end); Ultra Sun (one
-  Pokémon against two, a loss sends you home as usual) and X (the same).
 - **Alternate forms:** a trainer's Unown in Ultra Sun showed the form the
   spoiler log names.
 
-Not yet seen in a game: Hau's first battle with beta 3 (now a single battle,
-as in the unchanged game), the shops of the DS and 3DS games other than
-Platinum and Sun, Totems in Sun and Moon, the double battles of Ruby,
-Sapphire, LeafGreen, Pearl, SoulSilver, Black, White 2, Y, Omega Ruby and
-Alpha Sapphire, and forms outside Ultra Sun (wild Pokémon in the DS games,
-legendaries and gifts on 3DS).
+Not yet seen in a game: Diamond, Pearl, HeartGold, SoulSilver and Black
+trainer battles on the test bench, Hau's first battle with Double battles
+on, the double battles of Y, Omega Ruby and Alpha Sapphire, the shops of
+the DS and 3DS games other than Platinum and Sun, Totems in Sun and Moon
+and at raised levels, and forms outside Ultra Sun.
 Feedback on those is the most useful. A freeze, a black screen or a
 Pokémon that looks wrong in battle is worth a report.
 
