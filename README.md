@@ -3,8 +3,8 @@
 <img align="right" src="beta-qr.png" width="168" alt="QR code that installs the Pokemon Randomizer beta through FBI">
 
 **No beta in testing right now.** The latest release is
-[2.5.0](https://github.com/ZIPender/pkmn-randomizer-3ds/releases/tag/2.5.0).
-Until the next beta comes out, this QR code installs 2.5.0, the same as the
+[2.5.1](https://github.com/ZIPender/pkmn-randomizer-3ds/releases/tag/2.5.1).
+Until the next beta comes out, this QR code installs 2.5.1, the same as the
 [main page](https://github.com/ZIPender/pkmn-randomizer-3ds).
 
 Thanks to everyone who tested the four 2.5.0 betas and reported what they
@@ -12,7 +12,8 @@ saw: the Ultra Sun crash at Hau's first battle, the Black 2/White 2 World
 Tournament crash, the eShop Sun/Moon crash on an Old 3DS XL, the settings
 code cut short ([issue #7](https://github.com/ZIPender/pkmn-randomizer-3ds/issues/7))
 and the Totem levels ([issue #8](https://github.com/ZIPender/pkmn-randomizer-3ds/issues/8)).
-All are fixed in 2.5.0.
+All are fixed in 2.5.0, and 2.5.1 gives X and Y's trainers made double
+their lines back.
 
 ## When a beta is out
 
