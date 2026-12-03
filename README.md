@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/hero.png" width="100%" alt="Pokemon Randomizer for Nintendo 3DS, version 2.4.4: your games, randomized on the console itself. GB, GBC, GBA, DS and 3DS games, Gen 1 to 7, 28 games. Scan the QR code with FBI to install it.">
+  <img src="media/hero.png" width="100%" alt="Pokemon Randomizer for Nintendo 3DS, version 2.5.0: your games, randomized on the console itself. GB, GBC, GBA, DS and 3DS games, Gen 1 to 7, 28 games. Scan the QR code with FBI to install it.">
 </p>
 
 <p align="center">
@@ -81,13 +81,19 @@ wrong.
 
 **What changes:** starters, wild Pokémon, trainers, legendaries and gifts,
 in-game trades, stats, types, abilities, evolutions, moves and TMs, items
-on the ground, and the shiny odds of wild Pokémon (Gen 2 to 7: pick a
-preset or type your own, like 1 in 36), with a spoiler log for when you're
-stuck. Fossils are always randomized, in every style. In X and Y, Korrina's
-Lucario becomes another Pokémon that can Mega Evolve, holding its own Mega
-Stone. **Every family catchable** (Customize › Wild) gives the first form of
-every evolution family a wild spot, so the whole Pokédex can be filled in one
-game.
+on the ground, what the special shops sell (department stores, a Poké
+Mart's second clerk), the Totem Pokémon of Sun, Moon, Ultra Sun and Ultra
+Moon, and the shiny odds of wild Pokémon (Gen 2 to 7: pick a preset or type
+your own, like 1 in 36), with a spoiler log for when you're stuck. Pokémon
+can come in their alternate forms: Alolan Vulpix, Rotom's appliances,
+Vivillon's patterns... Fossils are always randomized, in every style. In X
+and Y, Korrina's Lucario becomes another Pokémon that can Mega Evolve,
+holding its own Mega Stone. **Every family catchable** (Customize › Wild)
+gives the first form of every evolution family a wild spot, so the whole
+Pokédex can be filled in one game. **Double battles** (Customize ›
+Trainers, from Ruby and Sapphire on) make every trainer battle a double
+battle; your rival's first battle and the games' own special battles stay
+as they are.
 
 **Cheats** (Customize › Cheats), in every game: **Instant text** shows each
 text box at once, battle text included (Standard and Chaos turn it on), and
